@@ -6,7 +6,7 @@ export default function Hero() {
       <div className="grid items-center gap-12 md:grid-cols-2">
         <div>
           <h1 className="text-4xl font-bold leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl">
-            Build your next great product faster
+            Because the only thing that should be aging is wine, not your receivables
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-foreground/60">
             The all-in-one platform that helps teams ship beautiful products with confidence.
